@@ -1,0 +1,21 @@
+# Requirements for AI Study Schedule Agent
+# Python 3.7+
+
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+
+# No other external dependencies required for basic functionality
+# The agent uses only Python standard library:
+# - datetime
+# - typing
+# - dataclasses
+# - enum
+# - re
+
+# Optional: For enhanced date parsing, you could add:
+# dateutil>=2.8.0
+
+# Optional: For integration with OpenAI API (if extending to use LLM):
+# openai>=1.0.0
+
